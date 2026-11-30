@@ -1,0 +1,6 @@
+{
+  "name": "Gun War",
+  "description": "High-fidelity landscape game lobby featuring custom levels, challenge modes, gun shop, codes, notifications, and settings.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
